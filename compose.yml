@@ -1,7 +1,7 @@
 ---
 services:
   db:
-    image: manishbaleraochoudary/pyapp:db_image
+    image: manishbaleraochoudary/papp:db_image
     deploy:
       replicas: 1
     ports:
@@ -10,7 +10,7 @@ services:
       - mynetwork
 
   auth_service:
-    image: manishbaleraochoudary/pyapp:auth_image
+    image: manishbaleraochoudary/papp:auth_image
     deploy:
       replicas: 1
     ports:
@@ -22,7 +22,7 @@ services:
     
 
   book_service:
-    image: manishbaleraochoudary/pyapp:book_image
+    image: manishbaleraochoudary/papp:book_image
     deploy:
       replicas: 1
     ports:
@@ -32,7 +32,7 @@ services:
     depends_on:
       - db
   borrow_service:
-    image: manishbaleraochoudary/pyapp:borrow_image
+    image: manishbaleraochoudary/papp:borrow_image
     deploy:
       replicas: 1
     ports:
@@ -43,7 +43,7 @@ services:
       - db
 
   frontend:
-    image: manishbaleraochoudary/pyapp:frontend
+    image: manishbaleraochoudary/papp:frontend
     deploy:
       replicas: 1
     ports:
